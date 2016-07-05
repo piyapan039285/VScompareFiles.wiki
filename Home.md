@@ -4,6 +4,9 @@ This application lets you compare 2 files using Visual Studio.
 * Windows Operating System with .NET 4.5 installed
 * Visual Studio 2012, or 2013, or 2015. Any version from Community is supported.
 
+#Download
+* Please go to release page: https://github.com/piyapan039285/VScompareFiles/releases
+
 #First time usage
 * Double click application. It will automatically register the program into "Send To" menu.
 
